@@ -16,6 +16,7 @@ This repository is a **defensive-publication record**. Its purpose is to place a
 | **03** | [Sealed-Independent-Then-Collapse Estimation](PUB-03-sealed-independent-collapse-estimation.md) | 2026-07-23 |
 | **04** | [Positional Fidelity as Validation Criterion — The Thomas Test](PUB-04-positional-fidelity-thomas-test.md) | 2026-09-13 |
 | **05** | [The Pull-Only Custody Pattern for Agentic Systems](PUB-05-pull-only-custody-pattern.md) | 2026-09-13 |
+| **06** | [Emanation: Paired Transcription and the Archival Strand](PUB-06-emanation-paired-transcription.md) | 2026-09-13 |
 
 ## Priority & corroboration
 
