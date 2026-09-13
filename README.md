@@ -14,6 +14,7 @@ This repository is a **defensive-publication record**. Its purpose is to place a
 | **01** | [The Semantic Admission Boundary](PUB-01-semantic-admission-boundary.md) | headgate lineage June 2026; corollary 2026-07-23 |
 | **02** | [The Corpus Callosum Pattern](PUB-02-corpus-callosum-pattern.md) | 2026-07-23 |
 | **03** | [Sealed-Independent-Then-Collapse Estimation](PUB-03-sealed-independent-collapse-estimation.md) | 2026-07-23 |
+| **04** | [Positional Fidelity as Validation Criterion — The Thomas Test](PUB-04-positional-fidelity-thomas-test.md) | 2026-09-13 |
 
 ## Priority & corroboration
 
