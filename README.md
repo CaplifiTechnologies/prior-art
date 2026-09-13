@@ -20,13 +20,13 @@ This repository is a **defensive-publication record**. Its purpose is to place a
 
 ## Priority & corroboration
 
-The public disclosure date is **2026-07-23**. Private, cloud-timestamped authorship evidence **predates** these public dates and is retained separately — including a June 2026 Query Protocol whitepaper and a December 2025 verification/trust research corpus. The content hashes of the full evidence set are notarized on an immutable public provenance chain:
+The original public disclosure date is **2026-07-23**. PUB-04, PUB-05, and PUB-06 were added **2026-09-13**. Private, cloud-timestamped authorship evidence **predates** these public dates and is retained separately — including a June 2026 Query Protocol whitepaper and a December 2025 verification/trust research corpus. The content hashes of the full evidence set are notarized on an immutable public provenance chain:
 
 - **GTV anchor:** chain `caplifi-ip-priority-2026-07-23`, batch root `sha256:44f7722bf30e37b14b88f044657748d4fa1117dc080beb008728d6125ed7e651`
 
 ## Scope — what is and isn't here
 
-**Included** (open by design; methods/standards better owned as prior art than patented): the four disclosures above.
+**Included** (open by design; methods/standards better owned as prior art than patented): the seven disclosures above.
 
 **Deliberately excluded** and *not* disclosed by this repository: several concrete, potentially-patentable mechanisms in the same portfolio are intentionally withheld and held for counsel. Their omission here is not abandonment; publishing them would foreclose patent options, so they are retained privately. This repository waives nothing regarding unpublished work.
 
